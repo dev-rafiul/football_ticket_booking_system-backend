@@ -28,6 +28,10 @@ WHERE payment_status IS NULL;
 
 
 
+-- Query 4: Retrieve Booking Details Using INNER JOIN
+
+
+
 SELECT
     b.booking_id,
     u.full_name,
@@ -42,6 +46,7 @@ INNER JOIN matches m
     ON b.match_id = m.match_id;
 
 
+-- Query 5: Retrieve All Users with Their Bookings
 
 
 
@@ -56,12 +61,20 @@ LEFT JOIN bookings b
 
 
 
+-- Query 6: Find Bookings Above Average Cost
+
+
+
 SELECT *
 FROM bookings
 WHERE total_cost > (
     SELECT AVG(total_cost)
     FROM bookings
 );
+
+
+-- Query 7: Retrieve Matches by Ticket Price
+
 SELECT *
 FROM matches
 ORDER BY base_ticket_price DESC

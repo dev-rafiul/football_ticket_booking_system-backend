@@ -15,6 +15,11 @@ WHERE full_name ILIKE 'Tanvir%'
 OR full_name ILIKE '%Haque%';
 
 
+-- Query 3: Handle NULL Payment Status
+
+
+
+
 SELECT
     booking_id,
     user_id,

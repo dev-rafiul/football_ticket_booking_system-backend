@@ -6,6 +6,11 @@ DROP TABLE IF EXISTS bookings;
 DROP TABLE IF EXISTS matches;
 DROP TABLE IF EXISTS users;
 
+
+-- Step 2: Create Users Table
+
+
+
 CREATE TABLE users (
     user_id INT PRIMARY KEY,
     full_name VARCHAR(100) NOT NULL,
@@ -14,6 +19,10 @@ CREATE TABLE users (
         CHECK (role IN ('Ticket Manager', 'Football Fan')),
     phone_number VARCHAR(20)
 );
+
+
+-- Step 3: Create Matches Table
+
 
 CREATE TABLE matches (
     match_id INT PRIMARY KEY,
@@ -24,6 +33,11 @@ CREATE TABLE matches (
     match_status VARCHAR(30) NOT NULL
         CHECK (match_status IN ('Available', 'Selling Fast', 'Sold Out', 'Postponed'))
 );
+
+
+-- Step 4: Create Bookings Table
+
+
 
 CREATE TABLE bookings (
     booking_id INT PRIMARY KEY,
